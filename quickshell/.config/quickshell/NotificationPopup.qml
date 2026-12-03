@@ -26,6 +26,7 @@ Scope {
     anchors {
       top: true
       right: true
+      bottom: true
     }
     margins {
       top: Theme.marginTop
@@ -33,7 +34,7 @@ Scope {
     }
 
     implicitWidth: Theme.popupWidthNormal
-    implicitHeight: 700
+    // implicitHeight: 800
     color: "transparent"
 
     WlrLayershell.layer: WlrLayer.Overlay
