@@ -77,6 +77,7 @@ local all_dnf_packages = {
 
   -- Hyprland / Physical desktop utilities
   { name = "hyprland",           tag = "hyprland" },
+  { name = "hyprscreenshot",           tag = "hyprland" },
   { name = "hyprland-guiutils",  tag = "hyprland" },
   { name = "wiremix",            tag = "hyprland" },
   { name = "blueman",            tag = "hyprland" },

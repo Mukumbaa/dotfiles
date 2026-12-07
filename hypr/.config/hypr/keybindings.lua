@@ -126,9 +126,10 @@ hl.bind("SUPER + SHIFT + I", hl.dsp.exec_cmd(apps.terminal .. " -e nmtui"))
 hl.bind("SUPER + B", hl.dsp.exec_cmd("blueman-manager"))
 hl.bind("SUPER + SHIFT + C", hl.dsp.exec_cmd("gnome-calendar"))
 
-hl.bind("Print", function() utils.hyprshot("region")() end)
-hl.bind("SHIFT + Print", function() utils.hyprshot("output")() end)
-hl.bind("SUPER + SHIFT + S", function() utils.hyprshot("region")() end)
+-- hl.bind("Print", function() utils.hyprshot("region")() end)
+-- hl.bind("SHIFT + Print", function() utils.hyprshot("output")() end)
+-- hl.bind("SUPER + SHIFT + S", function() utils.hyprshot("region")() end)
+hl.bind("Print", hl.dsp.exec_cmd("hyprscreenshot --notify"))
 
 hl.bind("SUPER + ALT + SPACE", utils.roll_wallpaper)
 hl.bind("SUPER + P", utils.float_window)
